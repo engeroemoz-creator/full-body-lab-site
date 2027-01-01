@@ -1,0 +1,15 @@
+Foot bones
+BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/README_e.html#Sec3
+
+Source — BodyParts3D 4.0, IS-A Tree
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/isa_BP3D_4.0_obj_99.zip
+Archive SHA-256 ac7d9ab0b3d75b4c75445f0f39e3782f309bbb321d2191f449773107ae504793
+
+The 28 left-foot elements listed in scripts/build-foot-bones.py were welded,
+registered as one foot to the app's bind pose, subdivided and reshaped.
+The arch and articular surfaces were fitted to the existing joint paths
+and plantar heights. Both sesamoids remain separate closed surfaces in one
+named mesh. The viewer mirrors the result for the right foot and generates
+normals, texture coordinates and ambient occlusion for the final surfaces.
