@@ -1,0 +1,4018 @@
+[
+ {
+  "name": "Acetabular labrum.l",
+  "layer": "joints",
+  "category": "labrum",
+  "side": "left",
+  "tris_source": 1408,
+  "tris_export": 1408
+ },
+ {
+  "name": "Acetabular labrum.r",
+  "layer": "joints",
+  "category": "labrum",
+  "side": "right",
+  "tris_source": 1408,
+  "tris_export": 1408
+ },
+ {
+  "name": "Acromioclavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Acromioclavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Annular ligament of radius.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 376,
+  "tris_export": 376
+ },
+ {
+  "name": "Annular ligament of radius.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 376,
+  "tris_export": 376
+ },
+ {
+  "name": "Antebrachial fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 4460,
+  "tris_export": 4460
+ },
+ {
+  "name": "Antebrachial fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 4460,
+  "tris_export": 4460
+ },
+ {
+  "name": "Anterior cruciate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1576,
+  "tris_export": 1576
+ },
+ {
+  "name": "Anterior cruciate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1576,
+  "tris_export": 1576
+ },
+ {
+  "name": "Anterior intermuscular septum of leg.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 208,
+  "tris_export": 208
+ },
+ {
+  "name": "Anterior intermuscular septum of leg.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 208,
+  "tris_export": 208
+ },
+ {
+  "name": "Anterior layer of thoracolumbar fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Anterior layer of thoracolumbar fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Anterior ligament of fibular head.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Anterior ligament of fibular head.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Anterior longitudinal ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 4928,
+  "tris_export": 4928
+ },
+ {
+  "name": "Anterior meniscotibial ligament (Lateral meniscus).l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Anterior meniscotibial ligament (Lateral meniscus).r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Anterior meniscotibial ligament (Medial meniscus).l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Anterior meniscotibial ligament (Medial meniscus).r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Anterior sacro-iliac ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 504,
+  "tris_export": 504
+ },
+ {
+  "name": "Anterior sacro-iliac ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 504,
+  "tris_export": 504
+ },
+ {
+  "name": "Anterior sternoclavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Anterior sternoclavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Anterior talocalcaneal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Anterior talocalcaneal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Anterior talofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Anterior talofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Anterior tibiofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Anterior tibiofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Arcuate popliteal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1288,
+  "tris_export": 1288
+ },
+ {
+  "name": "Arcuate popliteal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1288,
+  "tris_export": 1288
+ },
+ {
+  "name": "Articular capsule of acromioclavicular joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1152,
+  "tris_export": 1152
+ },
+ {
+  "name": "Articular capsule of acromioclavicular joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1152,
+  "tris_export": 1152
+ },
+ {
+  "name": "Articular capsule of elbow joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1728,
+  "tris_export": 1728
+ },
+ {
+  "name": "Articular capsule of elbow joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1728,
+  "tris_export": 1728
+ },
+ {
+  "name": "Articular capsule of glenohumeral joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 3232,
+  "tris_export": 3232
+ },
+ {
+  "name": "Articular capsule of glenohumeral joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 3232,
+  "tris_export": 3232
+ },
+ {
+  "name": "Articular capsule of hip joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1120,
+  "tris_export": 1120
+ },
+ {
+  "name": "Articular capsule of hip joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1120,
+  "tris_export": 1120
+ },
+ {
+  "name": "Articular capsule of interphalangeal joint of great toe.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 384,
+  "tris_export": 384
+ },
+ {
+  "name": "Articular capsule of interphalangeal joint of great toe.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 384,
+  "tris_export": 384
+ },
+ {
+  "name": "Articular capsule of knee joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 2944,
+  "tris_export": 2944
+ },
+ {
+  "name": "Articular capsule of knee joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 2944,
+  "tris_export": 2944
+ },
+ {
+  "name": "Articular capsule of radiocarpal joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1342,
+  "tris_export": 1342
+ },
+ {
+  "name": "Articular capsule of radiocarpal joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1342,
+  "tris_export": 1342
+ },
+ {
+  "name": "Articular capsule of sternoclavicular joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1008,
+  "tris_export": 1008
+ },
+ {
+  "name": "Articular capsule of sternoclavicular joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1008,
+  "tris_export": 1008
+ },
+ {
+  "name": "Articular capsule of superior tibiofibular joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 560,
+  "tris_export": 560
+ },
+ {
+  "name": "Articular capsule of superior tibiofibular joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 560,
+  "tris_export": 560
+ },
+ {
+  "name": "Articular capsule of temporomandibular joint.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1800,
+  "tris_export": 1800
+ },
+ {
+  "name": "Articular capsule of temporomandibular joint.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1800,
+  "tris_export": 1800
+ },
+ {
+  "name": "Articular capsules of distal interphalangeal joints of foot.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1424,
+  "tris_export": 1424
+ },
+ {
+  "name": "Articular capsules of distal interphalangeal joints of foot.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1424,
+  "tris_export": 1424
+ },
+ {
+  "name": "Articular capsules of distal interphalangeal joints.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1504,
+  "tris_export": 1504
+ },
+ {
+  "name": "Articular capsules of distal interphalangeal joints.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1504,
+  "tris_export": 1504
+ },
+ {
+  "name": "Articular capsules of metacarpophalangeal joints.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1568,
+  "tris_export": 1568
+ },
+ {
+  "name": "Articular capsules of metacarpophalangeal joints.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1568,
+  "tris_export": 1568
+ },
+ {
+  "name": "Articular capsules of metatarsophalangeal joints.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1752,
+  "tris_export": 1752
+ },
+ {
+  "name": "Articular capsules of metatarsophalangeal joints.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1752,
+  "tris_export": 1752
+ },
+ {
+  "name": "Articular capsules of proximal interphalangeal joints of foot.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1464,
+  "tris_export": 1464
+ },
+ {
+  "name": "Articular capsules of proximal interphalangeal joints of foot.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1464,
+  "tris_export": 1464
+ },
+ {
+  "name": "Articular capsules of proximal interphalangeal joints.l",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "left",
+  "tris_source": 1392,
+  "tris_export": 1392
+ },
+ {
+  "name": "Articular capsules of proximal interphalangeal joints.r",
+  "layer": "joints",
+  "category": "joint_capsule",
+  "side": "right",
+  "tris_source": 1392,
+  "tris_export": 1392
+ },
+ {
+  "name": "Articular disc of acromioclavicular joint.l",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "left",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Articular disc of acromioclavicular joint.r",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "right",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Articular disc of distal radio-ulnar joint.l",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "left",
+  "tris_source": 28,
+  "tris_export": 28
+ },
+ {
+  "name": "Articular disc of distal radio-ulnar joint.r",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "right",
+  "tris_source": 28,
+  "tris_export": 28
+ },
+ {
+  "name": "Articular disc of sternoclavicular joint.l",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "left",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Articular disc of sternoclavicular joint.r",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "right",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Articular disc of temporomandibular joint.l",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "left",
+  "tris_source": 288,
+  "tris_export": 288
+ },
+ {
+  "name": "Articular disc of temporomandibular joint.r",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "right",
+  "tris_source": 288,
+  "tris_export": 288
+ },
+ {
+  "name": "Brachial fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 3018,
+  "tris_export": 3018
+ },
+ {
+  "name": "Brachial fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 3018,
+  "tris_export": 3018
+ },
+ {
+  "name": "Calcaneocuboid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Calcaneocuboid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Calcaneofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Calcaneofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Calcaneonavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Calcaneonavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Capitohamate interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Capitohamate interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Clavipectoral fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 1280,
+  "tris_export": 1280
+ },
+ {
+  "name": "Clavipectoral fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 1280,
+  "tris_export": 1280
+ },
+ {
+  "name": "Collateral interphalangeal ligaments of foot.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 2696,
+  "tris_export": 2696
+ },
+ {
+  "name": "Collateral interphalangeal ligaments of foot.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 2696,
+  "tris_export": 2696
+ },
+ {
+  "name": "Collateral interphalangeal ligaments of hand.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1968,
+  "tris_export": 1968
+ },
+ {
+  "name": "Collateral interphalangeal ligaments of hand.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1968,
+  "tris_export": 1968
+ },
+ {
+  "name": "Collateral metacarpophalangeal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1040,
+  "tris_export": 1040
+ },
+ {
+  "name": "Collateral metacarpophalangeal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1040,
+  "tris_export": 1040
+ },
+ {
+  "name": "Collateral metatarsophalangeal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1616,
+  "tris_export": 1616
+ },
+ {
+  "name": "Collateral metatarsophalangeal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1616,
+  "tris_export": 1616
+ },
+ {
+  "name": "Conoid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Conoid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Coraco-acromial ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Coraco-acromial ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Coracohumeral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Coracohumeral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Costoclavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Costoclavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Costotransverse ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 396,
+  "tris_export": 396
+ },
+ {
+  "name": "Costotransverse ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 396,
+  "tris_export": 396
+ },
+ {
+  "name": "Cricopharyngeal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 3119,
+  "tris_export": 3119
+ },
+ {
+  "name": "Cricopharyngeal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 3119,
+  "tris_export": 3119
+ },
+ {
+  "name": "Cruciform part of fibrous sheath of digit of hand.l",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "left",
+  "tris_source": 4728,
+  "tris_export": 4728
+ },
+ {
+  "name": "Cruciform part of fibrous sheath of digit of hand.r",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "right",
+  "tris_source": 4728,
+  "tris_export": 4728
+ },
+ {
+  "name": "Crural fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 10875,
+  "tris_export": 5999
+ },
+ {
+  "name": "Crural fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 10875,
+  "tris_export": 5999
+ },
+ {
+  "name": "Cuneocuboid interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Cuneocuboid interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Cuneometatarsal interosseous ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 36,
+  "tris_export": 36
+ },
+ {
+  "name": "Cuneometatarsal interosseous ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 36,
+  "tris_export": 36
+ },
+ {
+  "name": "Deep part of tibial collateral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 256,
+  "tris_export": 256
+ },
+ {
+  "name": "Deep part of tibial collateral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 256,
+  "tris_export": 256
+ },
+ {
+  "name": "Deep transverse metacarpal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 60,
+  "tris_export": 60
+ },
+ {
+  "name": "Deep transverse metacarpal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 60,
+  "tris_export": 60
+ },
+ {
+  "name": "Deep transverse metatarsal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Deep transverse metatarsal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Deltoid fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 3541,
+  "tris_export": 3541
+ },
+ {
+  "name": "Deltoid fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 3541,
+  "tris_export": 3541
+ },
+ {
+  "name": "Descending part of iliofemoral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 608,
+  "tris_export": 608
+ },
+ {
+  "name": "Descending part of iliofemoral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 608,
+  "tris_export": 608
+ },
+ {
+  "name": "Diaphragmatic fascia",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "midline",
+  "tris_source": 4708,
+  "tris_export": 4708
+ },
+ {
+  "name": "Dorsal calcaneocuboid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal calcaneocuboid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal carpometacarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 148,
+  "tris_export": 148
+ },
+ {
+  "name": "Dorsal carpometacarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 148,
+  "tris_export": 148
+ },
+ {
+  "name": "Dorsal cuboideonavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal cuboideonavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal cuneocuboid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal cuneocuboid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal cuneonavicular ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 60,
+  "tris_export": 60
+ },
+ {
+  "name": "Dorsal cuneonavicular ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 60,
+  "tris_export": 60
+ },
+ {
+  "name": "Dorsal fascia of hand.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 1445,
+  "tris_export": 1445
+ },
+ {
+  "name": "Dorsal fascia of hand.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 1445,
+  "tris_export": 1445
+ },
+ {
+  "name": "Dorsal intercarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 440,
+  "tris_export": 440
+ },
+ {
+  "name": "Dorsal intercarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 440,
+  "tris_export": 440
+ },
+ {
+  "name": "Dorsal intercuneiform ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Dorsal intercuneiform ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Dorsal metacarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Dorsal metacarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Dorsal metatarsal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Dorsal metatarsal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Dorsal radio-ulnar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal radio-ulnar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Dorsal radiocarpal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Dorsal radiocarpal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Dorsal scaphotriquetral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Dorsal scaphotriquetral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Dorsal tarsometatarsal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 392,
+  "tris_export": 392
+ },
+ {
+  "name": "Dorsal tarsometatarsal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 392,
+  "tris_export": 392
+ },
+ {
+  "name": "Dorsal ulnocarpal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 120,
+  "tris_export": 120
+ },
+ {
+  "name": "Dorsal ulnocarpal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 120,
+  "tris_export": 120
+ },
+ {
+  "name": "Epicranial aponeurosis.l",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "left",
+  "tris_source": 20118,
+  "tris_export": 4000
+ },
+ {
+  "name": "Epicranial aponeurosis.r",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "right",
+  "tris_source": 20118,
+  "tris_export": 4000
+ },
+ {
+  "name": "Extensor retinaculum of wrist.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 368,
+  "tris_export": 368
+ },
+ {
+  "name": "Extensor retinaculum of wrist.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 368,
+  "tris_export": 368
+ },
+ {
+  "name": "External intercostal membrane.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 6736,
+  "tris_export": 6000
+ },
+ {
+  "name": "External intercostal membrane.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 6736,
+  "tris_export": 6000
+ },
+ {
+  "name": "Fascia lata.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 12907,
+  "tris_export": 6000
+ },
+ {
+  "name": "Fascia lata.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 12907,
+  "tris_export": 6000
+ },
+ {
+  "name": "Fibular collateral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Fibular collateral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Flexor retinaculum of ankle.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 696,
+  "tris_export": 696
+ },
+ {
+  "name": "Flexor retinaculum of ankle.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 696,
+  "tris_export": 696
+ },
+ {
+  "name": "Flexor retinaculum of wrist.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 524,
+  "tris_export": 524
+ },
+ {
+  "name": "Flexor retinaculum of wrist.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 524,
+  "tris_export": 524
+ },
+ {
+  "name": "Frenula capsulae.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 864,
+  "tris_export": 864
+ },
+ {
+  "name": "Frenula capsulae.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 864,
+  "tris_export": 864
+ },
+ {
+  "name": "Glenoid labrum.l",
+  "layer": "joints",
+  "category": "labrum",
+  "side": "left",
+  "tris_source": 848,
+  "tris_export": 848
+ },
+ {
+  "name": "Glenoid labrum.r",
+  "layer": "joints",
+  "category": "labrum",
+  "side": "right",
+  "tris_source": 848,
+  "tris_export": 848
+ },
+ {
+  "name": "Iliolumbar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 112,
+  "tris_export": 112
+ },
+ {
+  "name": "Iliolumbar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 112,
+  "tris_export": 112
+ },
+ {
+  "name": "Iliopectineal arch.l",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "left",
+  "tris_source": 26,
+  "tris_export": 26
+ },
+ {
+  "name": "Iliopectineal arch.r",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "right",
+  "tris_source": 280,
+  "tris_export": 280
+ },
+ {
+  "name": "Iliopsoas fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 1602,
+  "tris_export": 1602
+ },
+ {
+  "name": "Iliopsoas fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 1602,
+  "tris_export": 1602
+ },
+ {
+  "name": "Iliotibial tract.l",
+  "layer": "fascia",
+  "category": "iliotibial_tract",
+  "side": "left",
+  "tris_source": 48612,
+  "tris_export": 8000
+ },
+ {
+  "name": "Iliotibial tract.r",
+  "layer": "fascia",
+  "category": "iliotibial_tract",
+  "side": "right",
+  "tris_source": 48612,
+  "tris_export": 8000
+ },
+ {
+  "name": "Inferior extensor retinaculum of ankle.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 316,
+  "tris_export": 316
+ },
+ {
+  "name": "Inferior extensor retinaculum of ankle.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 316,
+  "tris_export": 316
+ },
+ {
+  "name": "Inferior fibular retinaculum.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 35,
+  "tris_export": 35
+ },
+ {
+  "name": "Inferior fibular retinaculum.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 35,
+  "tris_export": 35
+ },
+ {
+  "name": "Inferior glenohumeral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Inferior glenohumeral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 320,
+  "tris_export": 320
+ },
+ {
+  "name": "Inferior pubic ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Inferior transverse scapular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Inferior transverse scapular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Infrapatellar fat pad.l",
+  "layer": "joints",
+  "category": "fat_pad",
+  "side": "left",
+  "tris_source": 768,
+  "tris_export": 768
+ },
+ {
+  "name": "Infrapatellar fat pad.r",
+  "layer": "joints",
+  "category": "fat_pad",
+  "side": "right",
+  "tris_source": 768,
+  "tris_export": 768
+ },
+ {
+  "name": "Inguinal ligament.l",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "left",
+  "tris_source": 1056,
+  "tris_export": 1056
+ },
+ {
+  "name": "Inguinal ligament.r",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "right",
+  "tris_source": 1056,
+  "tris_export": 1056
+ },
+ {
+  "name": "Interclavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Interclavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Intercornual ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Intercornual ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Intercuneiform interosseous ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Intercuneiform interosseous ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Internal intercostal membrane.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 4720,
+  "tris_export": 4720
+ },
+ {
+  "name": "Internal intercostal membrane.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 4720,
+  "tris_export": 4720
+ },
+ {
+  "name": "Interosseous membrane of forearm.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 2766,
+  "tris_export": 2766
+ },
+ {
+  "name": "Interosseous membrane of forearm.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 2766,
+  "tris_export": 2766
+ },
+ {
+  "name": "Interosseous membrane of leg.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12642,
+  "tris_export": 6000
+ },
+ {
+  "name": "Interosseous membrane of leg.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12642,
+  "tris_export": 6000
+ },
+ {
+  "name": "Interosseous metacarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Interosseous metacarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Interosseous sacro-iliac ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Interosseous sacro-iliac ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Interpubic disc",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 416,
+  "tris_export": 416
+ },
+ {
+  "name": "Intersesamoid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Intersesamoid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Interspinous ligaments",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 584,
+  "tris_export": 584
+ },
+ {
+  "name": "Intertransverse ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 11440,
+  "tris_export": 6000
+ },
+ {
+  "name": "Intertransverse ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 11440,
+  "tris_export": 6000
+ },
+ {
+  "name": "Intervertebral disc C2-C3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 848,
+  "tris_export": 848
+ },
+ {
+  "name": "Intervertebral disc C3-C4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 688,
+  "tris_export": 688
+ },
+ {
+  "name": "Intervertebral disc C4-C5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 856,
+  "tris_export": 856
+ },
+ {
+  "name": "Intervertebral disc C5-C6",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 968,
+  "tris_export": 968
+ },
+ {
+  "name": "Intervertebral disc C6-C7",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 834,
+  "tris_export": 834
+ },
+ {
+  "name": "Intervertebral disc C7-T1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1168,
+  "tris_export": 1168
+ },
+ {
+  "name": "Intervertebral disc L1-L2",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3132,
+  "tris_export": 3132
+ },
+ {
+  "name": "Intervertebral disc L2-L3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3388,
+  "tris_export": 3388
+ },
+ {
+  "name": "Intervertebral disc L3-L4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3116,
+  "tris_export": 3116
+ },
+ {
+  "name": "Intervertebral disc L4-L5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3286,
+  "tris_export": 3286
+ },
+ {
+  "name": "Intervertebral disc L5-S1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3586,
+  "tris_export": 3586
+ },
+ {
+  "name": "Intervertebral disc T1-T2",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1252,
+  "tris_export": 1252
+ },
+ {
+  "name": "Intervertebral disc T10-T11",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 2870,
+  "tris_export": 2870
+ },
+ {
+  "name": "Intervertebral disc T11-T12",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3392,
+  "tris_export": 3392
+ },
+ {
+  "name": "Intervertebral disc T12-L1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 3328,
+  "tris_export": 3328
+ },
+ {
+  "name": "Intervertebral disc T2-T3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1324,
+  "tris_export": 1324
+ },
+ {
+  "name": "Intervertebral disc T3-T4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1360,
+  "tris_export": 1360
+ },
+ {
+  "name": "Intervertebral disc T4-T5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1630,
+  "tris_export": 1630
+ },
+ {
+  "name": "Intervertebral disc T5-T6",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1738,
+  "tris_export": 1738
+ },
+ {
+  "name": "Intervertebral disc T6-T7",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 2388,
+  "tris_export": 2388
+ },
+ {
+  "name": "Intervertebral disc T7-T8",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 2658,
+  "tris_export": 2658
+ },
+ {
+  "name": "Intervertebral disc T8-T9",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 2890,
+  "tris_export": 2890
+ },
+ {
+  "name": "Intervertebral disc T9-T10",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 1248,
+  "tris_export": 1248
+ },
+ {
+  "name": "Intra-articular ligament of head of rib",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 108,
+  "tris_export": 108
+ },
+ {
+  "name": "Intra-articular ligament of head of rib.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 108,
+  "tris_export": 108
+ },
+ {
+  "name": "Investing abdominal fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 11106,
+  "tris_export": 6000
+ },
+ {
+  "name": "Investing abdominal fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 11106,
+  "tris_export": 6000
+ },
+ {
+  "name": "Ischiofemoral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 672,
+  "tris_export": 672
+ },
+ {
+  "name": "Ischiofemoral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 672,
+  "tris_export": 672
+ },
+ {
+  "name": "Lateral femoral intermuscular septum.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 588,
+  "tris_export": 588
+ },
+ {
+  "name": "Lateral femoral intermuscular septum.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 588,
+  "tris_export": 588
+ },
+ {
+  "name": "Lateral intermuscular septum of arm.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 160,
+  "tris_export": 160
+ },
+ {
+  "name": "Lateral intermuscular septum of arm.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 160,
+  "tris_export": 160
+ },
+ {
+  "name": "Lateral meniscus.l",
+  "layer": "joints",
+  "category": "meniscus",
+  "side": "left",
+  "tris_source": 468,
+  "tris_export": 468
+ },
+ {
+  "name": "Lateral meniscus.r",
+  "layer": "joints",
+  "category": "meniscus",
+  "side": "right",
+  "tris_source": 468,
+  "tris_export": 468
+ },
+ {
+  "name": "Lateral patellar retinaculum.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 148,
+  "tris_export": 148
+ },
+ {
+  "name": "Lateral patellar retinaculum.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 148,
+  "tris_export": 148
+ },
+ {
+  "name": "Lateral talocalcaneal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Lateral talocalcaneal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Lateral temporomandibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 76,
+  "tris_export": 76
+ },
+ {
+  "name": "Lateral temporomandibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 76,
+  "tris_export": 76
+ },
+ {
+  "name": "Lateral thyrohyoid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 912,
+  "tris_export": 912
+ },
+ {
+  "name": "Lateral thyrohyoid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 912,
+  "tris_export": 912
+ },
+ {
+  "name": "Ligament of head of femur.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 780,
+  "tris_export": 780
+ },
+ {
+  "name": "Ligament of head of femur.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 780,
+  "tris_export": 780
+ },
+ {
+  "name": "Ligamenta flava",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 4728,
+  "tris_export": 4728
+ },
+ {
+  "name": "Linea alba",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "midline",
+  "tris_source": 338,
+  "tris_export": 338
+ },
+ {
+  "name": "Long plantar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 3486,
+  "tris_export": 3486
+ },
+ {
+  "name": "Long plantar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 3486,
+  "tris_export": 3486
+ },
+ {
+  "name": "Lunotriquetral interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Lunotriquetral interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Masseteric fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 398,
+  "tris_export": 398
+ },
+ {
+  "name": "Masseteric fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 398,
+  "tris_export": 398
+ },
+ {
+  "name": "Medial femoral intermuscular septum.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 7714,
+  "tris_export": 6000
+ },
+ {
+  "name": "Medial femoral intermuscular septum.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 7714,
+  "tris_export": 6000
+ },
+ {
+  "name": "Medial intermuscular septum of arm.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 312,
+  "tris_export": 312
+ },
+ {
+  "name": "Medial intermuscular septum of arm.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 312,
+  "tris_export": 312
+ },
+ {
+  "name": "Medial meniscus.l",
+  "layer": "joints",
+  "category": "meniscus",
+  "side": "left",
+  "tris_source": 284,
+  "tris_export": 284
+ },
+ {
+  "name": "Medial meniscus.r",
+  "layer": "joints",
+  "category": "meniscus",
+  "side": "right",
+  "tris_source": 284,
+  "tris_export": 284
+ },
+ {
+  "name": "Medial patellar retinaculum.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 184,
+  "tris_export": 184
+ },
+ {
+  "name": "Medial patellar retinaculum.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 184,
+  "tris_export": 184
+ },
+ {
+  "name": "Medial talocalcaneal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Medial talocalcaneal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Median cricothyroid ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 1958,
+  "tris_export": 1958
+ },
+ {
+  "name": "Median thyrohyoid ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 2771,
+  "tris_export": 2771
+ },
+ {
+  "name": "Meniscopatellar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Meniscopatellar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Metatarsal interosseous ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Metatarsal interosseous ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Middle glenohumeral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 280,
+  "tris_export": 280
+ },
+ {
+  "name": "Middle glenohumeral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 280,
+  "tris_export": 280
+ },
+ {
+  "name": "Middle layer of thoracolumbar fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 160,
+  "tris_export": 160
+ },
+ {
+  "name": "Middle layer of thoracolumbar fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 160,
+  "tris_export": 160
+ },
+ {
+  "name": "Nuchal ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 648,
+  "tris_export": 648
+ },
+ {
+  "name": "Nucleus pulposus C2-C3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus C3-C4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus C4-C5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus C5-C6",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus C6-C7",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus C7-T1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus L1-L2",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus L2-L3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus L3-L4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus L4-L5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus L5-S1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T1-T2",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T10-T11",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T11-T12",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T12-L1",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T2-T3",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T3-T4",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T4-T5",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T5-T6",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T6-T7",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T7-T8",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T8-T9",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Nucleus pulposus T9-T10",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 960,
+  "tris_export": 960
+ },
+ {
+  "name": "Oblique cord.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Oblique cord.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Oblique popliteal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 368,
+  "tris_export": 368
+ },
+ {
+  "name": "Oblique popliteal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 368,
+  "tris_export": 368
+ },
+ {
+  "name": "Obturator membrane.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1072,
+  "tris_export": 1072
+ },
+ {
+  "name": "Obturator membrane.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1072,
+  "tris_export": 1072
+ },
+ {
+  "name": "Palmar aponeurosis.l",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "left",
+  "tris_source": 1284,
+  "tris_export": 1284
+ },
+ {
+  "name": "Palmar aponeurosis.r",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "right",
+  "tris_source": 1284,
+  "tris_export": 1284
+ },
+ {
+  "name": "Palmar capitohamate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Palmar capitohamate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Palmar carpometacarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 416,
+  "tris_export": 416
+ },
+ {
+  "name": "Palmar carpometacarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 416,
+  "tris_export": 416
+ },
+ {
+  "name": "Palmar interphalangeal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 864,
+  "tris_export": 864
+ },
+ {
+  "name": "Palmar interphalangeal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 864,
+  "tris_export": 864
+ },
+ {
+  "name": "Palmar lunotriquetral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Palmar lunotriquetral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Palmar metacarpal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Palmar metacarpal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Palmar radio-ulnar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Palmar radio-ulnar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Palmar scaphotriquetral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 256,
+  "tris_export": 256
+ },
+ {
+  "name": "Palmar scaphotriquetral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 256,
+  "tris_export": 256
+ },
+ {
+  "name": "Palmar trapezoideocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Palmar trapezoideocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pectoral fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 2709,
+  "tris_export": 2709
+ },
+ {
+  "name": "Pectoral fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 2709,
+  "tris_export": 2709
+ },
+ {
+  "name": "Piriformis fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 926,
+  "tris_export": 926
+ },
+ {
+  "name": "Piriformis fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 926,
+  "tris_export": 926
+ },
+ {
+  "name": "Pisohamate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pisohamate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pisometacarpal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pisometacarpal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pisotriquetral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 264,
+  "tris_export": 264
+ },
+ {
+  "name": "Pisotriquetral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 264,
+  "tris_export": 264
+ },
+ {
+  "name": "Plantar aponeurosis.l",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "left",
+  "tris_source": 406,
+  "tris_export": 406
+ },
+ {
+  "name": "Plantar aponeurosis.r",
+  "layer": "fascia",
+  "category": "aponeurosis",
+  "side": "right",
+  "tris_source": 406,
+  "tris_export": 406
+ },
+ {
+  "name": "Plantar calcaneocuboid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Plantar calcaneocuboid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Plantar calcaneonavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Plantar calcaneonavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Plantar cuboideonavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Plantar cuboideonavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Plantar cuneocuboid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Plantar cuneocuboid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Plantar cuneonavicular ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 52,
+  "tris_export": 52
+ },
+ {
+  "name": "Plantar cuneonavicular ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 52,
+  "tris_export": 52
+ },
+ {
+  "name": "Plantar intercuneiform ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Plantar intercuneiform ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 24,
+  "tris_export": 24
+ },
+ {
+  "name": "Plantar interphalangeal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 1616,
+  "tris_export": 1616
+ },
+ {
+  "name": "Plantar interphalangeal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 1616,
+  "tris_export": 1616
+ },
+ {
+  "name": "Plantar metatarsal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Plantar metatarsal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 48,
+  "tris_export": 48
+ },
+ {
+  "name": "Plantar metatarsophalangeal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 880,
+  "tris_export": 880
+ },
+ {
+  "name": "Plantar metatarsophalangeal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 880,
+  "tris_export": 880
+ },
+ {
+  "name": "Plantar tarsometatarsal ligaments.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 100,
+  "tris_export": 100
+ },
+ {
+  "name": "Plantar tarsometatarsal ligaments.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 100,
+  "tris_export": 100
+ },
+ {
+  "name": "Popliteal fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 488,
+  "tris_export": 488
+ },
+ {
+  "name": "Popliteal fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 488,
+  "tris_export": 488
+ },
+ {
+  "name": "Popliteofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 896,
+  "tris_export": 896
+ },
+ {
+  "name": "Popliteofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 896,
+  "tris_export": 896
+ },
+ {
+  "name": "Posterior cruciate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 788,
+  "tris_export": 788
+ },
+ {
+  "name": "Posterior cruciate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 788,
+  "tris_export": 788
+ },
+ {
+  "name": "Posterior intermuscular septum of leg.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 265,
+  "tris_export": 265
+ },
+ {
+  "name": "Posterior intermuscular septum of leg.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 265,
+  "tris_export": 265
+ },
+ {
+  "name": "Posterior layer of thoracolumbar fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 313,
+  "tris_export": 313
+ },
+ {
+  "name": "Posterior layer of thoracolumbar fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 313,
+  "tris_export": 313
+ },
+ {
+  "name": "Posterior ligament of fibular head.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Posterior ligament of fibular head.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 176,
+  "tris_export": 176
+ },
+ {
+  "name": "Posterior longitudinal ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 7536,
+  "tris_export": 6000
+ },
+ {
+  "name": "Posterior meniscotibial ligament (Lateral meniscus).l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 192,
+  "tris_export": 192
+ },
+ {
+  "name": "Posterior meniscotibial ligament (Lateral meniscus).r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 192,
+  "tris_export": 192
+ },
+ {
+  "name": "Posterior meniscotibial ligament (Medial meniscus).l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 304,
+  "tris_export": 304
+ },
+ {
+  "name": "Posterior meniscotibial ligament (Medial meniscus).r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 304,
+  "tris_export": 304
+ },
+ {
+  "name": "Posterior sacro-iliac ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 5456,
+  "tris_export": 5456
+ },
+ {
+  "name": "Posterior sacro-iliac ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 5456,
+  "tris_export": 5456
+ },
+ {
+  "name": "Posterior sternoclavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Posterior sternoclavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Posterior talocalcaneal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Posterior talocalcaneal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 80,
+  "tris_export": 80
+ },
+ {
+  "name": "Posterior talofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Posterior talofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 32,
+  "tris_export": 32
+ },
+ {
+  "name": "Posterior tibiofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Posterior tibiofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 248,
+  "tris_export": 248
+ },
+ {
+  "name": "Posterior tibiotalar ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Posterior tibiotalar ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Pterygospinous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pterygospinous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Pubic symphysis",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 416,
+  "tris_export": 416
+ },
+ {
+  "name": "Pubofemoral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 392,
+  "tris_export": 392
+ },
+ {
+  "name": "Pubofemoral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 392,
+  "tris_export": 392
+ },
+ {
+  "name": "Quadrangular membrane.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 4592,
+  "tris_export": 4592
+ },
+ {
+  "name": "Quadrangular membrane.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 4592,
+  "tris_export": 4592
+ },
+ {
+  "name": "Quadrate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Quadrate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Radial collateral ligament of wrist joint.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 144,
+  "tris_export": 144
+ },
+ {
+  "name": "Radial collateral ligament of wrist joint.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 144,
+  "tris_export": 144
+ },
+ {
+  "name": "Radial collateral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Radial collateral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Radiate carpal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 408,
+  "tris_export": 408
+ },
+ {
+  "name": "Radiate carpal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 408,
+  "tris_export": 408
+ },
+ {
+  "name": "Radiate ligament of head of rib.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 3456,
+  "tris_export": 3456
+ },
+ {
+  "name": "Radiate ligament of head of rib.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 3456,
+  "tris_export": 3456
+ },
+ {
+  "name": "Radiocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Radiocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Radioscaphocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 20,
+  "tris_export": 20
+ },
+ {
+  "name": "Radioscaphocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 20,
+  "tris_export": 20
+ },
+ {
+  "name": "Sacrococcygeal symphysis",
+  "layer": "joints",
+  "category": "disc_or_symphysis",
+  "side": "midline",
+  "tris_source": 188,
+  "tris_export": 188
+ },
+ {
+  "name": "Sacrospinous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 280,
+  "tris_export": 280
+ },
+ {
+  "name": "Sacrospinous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 280,
+  "tris_export": 280
+ },
+ {
+  "name": "Sacrotuberous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 656,
+  "tris_export": 656
+ },
+ {
+  "name": "Sacrotuberous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 656,
+  "tris_export": 656
+ },
+ {
+  "name": "Scaphocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Scaphocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Scapholunate interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Scapholunate interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Scaphotrapeziotrapezoidal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 144,
+  "tris_export": 144
+ },
+ {
+  "name": "Scaphotrapeziotrapezoidal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 144,
+  "tris_export": 144
+ },
+ {
+  "name": "Sphenomandibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 288,
+  "tris_export": 288
+ },
+ {
+  "name": "Sphenomandibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 288,
+  "tris_export": 288
+ },
+ {
+  "name": "Stylohyoid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 624,
+  "tris_export": 624
+ },
+ {
+  "name": "Stylohyoid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 624,
+  "tris_export": 624
+ },
+ {
+  "name": "Stylomandibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 44,
+  "tris_export": 44
+ },
+ {
+  "name": "Stylomandibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 44,
+  "tris_export": 44
+ },
+ {
+  "name": "Superficial investing cervical fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 3336,
+  "tris_export": 3336
+ },
+ {
+  "name": "Superficial investing cervical fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 3336,
+  "tris_export": 3336
+ },
+ {
+  "name": "Superficial layer of temporal fascia.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 685,
+  "tris_export": 685
+ },
+ {
+  "name": "Superficial layer of temporal fascia.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 685,
+  "tris_export": 685
+ },
+ {
+  "name": "Superficial part of tibial collateral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Superficial part of tibial collateral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 496,
+  "tris_export": 496
+ },
+ {
+  "name": "Superficial transverse metacarpal ligament.l",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "left",
+  "tris_source": 192,
+  "tris_export": 192
+ },
+ {
+  "name": "Superficial transverse metacarpal ligament.r",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "right",
+  "tris_source": 192,
+  "tris_export": 192
+ },
+ {
+  "name": "Superficial transverse metatarsal ligament.l",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "left",
+  "tris_source": 99,
+  "tris_export": 99
+ },
+ {
+  "name": "Superficial transverse metatarsal ligament.r",
+  "layer": "fascia",
+  "category": "retinaculum_or_fibrous",
+  "side": "right",
+  "tris_source": 99,
+  "tris_export": 99
+ },
+ {
+  "name": "Superior extensor retinaculum of ankle.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 260,
+  "tris_export": 260
+ },
+ {
+  "name": "Superior extensor retinaculum of ankle.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 260,
+  "tris_export": 260
+ },
+ {
+  "name": "Superior fibular retinaculum.l",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "left",
+  "tris_source": 652,
+  "tris_export": 652
+ },
+ {
+  "name": "Superior fibular retinaculum.r",
+  "layer": "fascia",
+  "category": "retinaculum",
+  "side": "right",
+  "tris_source": 652,
+  "tris_export": 652
+ },
+ {
+  "name": "Superior glenohumeral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Superior glenohumeral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 200,
+  "tris_export": 200
+ },
+ {
+  "name": "Superior pubic ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 96,
+  "tris_export": 96
+ },
+ {
+  "name": "Superior transverse scapular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Superior transverse scapular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Supraspinous ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 872,
+  "tris_export": 872
+ },
+ {
+  "name": "Talocalcaneal interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 424,
+  "tris_export": 424
+ },
+ {
+  "name": "Talocalcaneal interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 424,
+  "tris_export": 424
+ },
+ {
+  "name": "Talonavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Talonavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Tibiocalcaneal ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Tibiocalcaneal ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Tibionavicular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 232,
+  "tris_export": 232
+ },
+ {
+  "name": "Tibionavicular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 232,
+  "tris_export": 232
+ },
+ {
+  "name": "Transversalis fascia",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "midline",
+  "tris_source": 4207,
+  "tris_export": 4207
+ },
+ {
+  "name": "Transverse acetabular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 568,
+  "tris_export": 568
+ },
+ {
+  "name": "Transverse acetabular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 568,
+  "tris_export": 568
+ },
+ {
+  "name": "Transverse humeral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 136,
+  "tris_export": 136
+ },
+ {
+  "name": "Transverse humeral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 464,
+  "tris_export": 464
+ },
+ {
+  "name": "Transverse intermuscular septum of leg.l",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "left",
+  "tris_source": 495,
+  "tris_export": 495
+ },
+ {
+  "name": "Transverse intermuscular septum of leg.r",
+  "layer": "fascia",
+  "category": "fascia_or_septum",
+  "side": "right",
+  "tris_source": 495,
+  "tris_export": 495
+ },
+ {
+  "name": "Transverse ligament of knee.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 432,
+  "tris_export": 432
+ },
+ {
+  "name": "Transverse ligament of knee.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 432,
+  "tris_export": 432
+ },
+ {
+  "name": "Transverse part of iliofemoral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 464,
+  "tris_export": 464
+ },
+ {
+  "name": "Transverse part of iliofemoral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 464,
+  "tris_export": 464
+ },
+ {
+  "name": "Transverse tibiofibular ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Transverse tibiofibular ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Trapeziotrapezoidal interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Trapeziotrapezoidal interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Trapezoid ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Trapezoid ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Trapezoideocapitate interosseous ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Trapezoideocapitate interosseous ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Triquetrocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 20,
+  "tris_export": 20
+ },
+ {
+  "name": "Triquetrocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 20,
+  "tris_export": 20
+ },
+ {
+  "name": "Triquetrohamate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Triquetrohamate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Triradiate cartilage.l",
+  "layer": "joints",
+  "category": "cartilage",
+  "side": "left",
+  "tris_source": 1604,
+  "tris_export": 1604
+ },
+ {
+  "name": "Triradiate cartilage.r",
+  "layer": "joints",
+  "category": "cartilage",
+  "side": "right",
+  "tris_source": 1604,
+  "tris_export": 1604
+ },
+ {
+  "name": "Ulnar collateral ligament of wrist joint.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Ulnar collateral ligament of wrist joint.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Ulnar collateral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Ulnar collateral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 152,
+  "tris_export": 152
+ },
+ {
+  "name": "Ulnocapitate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Ulnocapitate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 128,
+  "tris_export": 128
+ },
+ {
+  "name": "Ulnolunate ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Ulnolunate ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 104,
+  "tris_export": 104
+ },
+ {
+  "name": "Ulnopisiform ligament",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "midline",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Ulnopisiform ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 12,
+  "tris_export": 12
+ },
+ {
+  "name": "Ulnotriquetral ligament.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Ulnotriquetral ligament.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 56,
+  "tris_export": 56
+ },
+ {
+  "name": "Zona orbicularis.l",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "left",
+  "tris_source": 4736,
+  "tris_export": 4736
+ },
+ {
+  "name": "Zona orbicularis.r",
+  "layer": "joints",
+  "category": "ligament_or_membrane",
+  "side": "right",
+  "tris_source": 4736,
+  "tris_export": 4736
+ }
+]
